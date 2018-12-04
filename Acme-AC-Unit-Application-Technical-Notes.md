@@ -5,3 +5,27 @@ This is place where we will be sharing documentation of the project
 ## Context Diagram 
 ![](https://github.com/adnan1975/cb-smart-ac/blob/master/cb-ac-cd.png)
 
+## Technology Stack 
+
+I have decided to use Php as it is good language for RAD. Although it requires a lot of optimizations and work to make it production ready. But ease of deployment and configuration made it my choice. 
+
+### API Server 
+
+for Router 
+Slim is micro framework that allows us to write rest api elegantly and quickly 
+
+for API documentation 
+Swagger is defacto tool for exposing APi documentation. 
+
+for Data storage 
+MySQL or Mongodb
+
+for Admin Console 
+Vanilla php or some admin console framework 
+
+for Dashboard
+Vanilla Js or some php graph framework like Lavacharts
+
+for alerts 
+simple phpmail 
+  
