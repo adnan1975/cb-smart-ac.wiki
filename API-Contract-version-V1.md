@@ -2,7 +2,7 @@ This Document is to show the API contract for V1 , the tool https://jsoneditoron
 
 ## Device API Endpoint for adding measurement
 ### Path 
-acme/device/measurement/add
+api/v1/device/measurement/add
 ### Method
 Post
 ### Request Header 
@@ -34,7 +34,7 @@ transactionId : unique identifier for the request.
 
 ## Device API Endpoint for searching device
 ### Path 
-acme/device/find
+api/v1/device/find
 ### Query Params
 <pre>
 serialNumber
@@ -73,7 +73,7 @@ transactionId : unique identifier for the request.
 ## User API (List all admins)
 
 ### Path 
-acme/admin/users
+api/v1/admin/users
 ### Method
 Get
 ### Request Header 
