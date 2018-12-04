@@ -20,7 +20,7 @@ Swagger is defacto tool for exposing APi documentation.
 for Data storage 
 MySQL or Mongodb
 
-for Admin Console 
+### Admin Console 
 Vanilla php or some admin console framework 
 
 for Dashboard
@@ -28,4 +28,6 @@ Vanilla Js or some php graph framework like Lavacharts
 
 for alerts 
 simple phpmail 
-  
+
+for Data storage 
+MySQL or Mongodb
