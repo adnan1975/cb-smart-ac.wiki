@@ -28,6 +28,7 @@ can we use react-admin
 for Dashboard
 Vanilla Js or some php graph framework like Lavacharts
 We can also use https://github.com/recharts/recharts
+https://marmelab.com/react-admin/Tutorial.html
 
 for alerts 
 simple phpmail 
