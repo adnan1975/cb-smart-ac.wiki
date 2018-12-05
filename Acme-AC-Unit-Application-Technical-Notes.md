@@ -35,3 +35,5 @@ simple phpmail
 
 for Data storage 
 MySQL or Mongodb
+
+Swagger url is http://104.248.180.30/v1/api-doc/index.html
