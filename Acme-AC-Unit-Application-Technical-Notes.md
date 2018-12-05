@@ -23,9 +23,11 @@ MySQL or Mongodb
 ### Admin Console 
 Vanilla php or some admin console framework 
 can use User Spice for user management 
+can we use react-admin
 
 for Dashboard
 Vanilla Js or some php graph framework like Lavacharts
+We can also use https://github.com/recharts/recharts
 
 for alerts 
 simple phpmail 
