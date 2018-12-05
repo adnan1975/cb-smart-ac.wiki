@@ -46,7 +46,7 @@ registrationNumber
 Get
 ### Request Header 
 <pre>
-userId: mac address for the AC to authenticate the device. 
+userId: logged in user. 
 transactionId : unique identifier for the request.
 </pre>
 
@@ -70,14 +70,14 @@ transactionId : unique identifier for the request.
   }
 ]</pre>
 
-## Device API Endpoint for searching device
+## Device API Endpoint for listing device
 ### Path 
 api/v1/device/list
 ### Method
 Get
 ### Request Header 
 <pre>
-userId: mac address for the AC to authenticate the device. 
+userId: logged in user. 
 transactionId : unique identifier for the request.
 </pre>
 
