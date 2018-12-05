@@ -22,6 +22,7 @@ MySQL or Mongodb
 
 ### Admin Console 
 Vanilla php or some admin console framework 
+can use User Spice for user management 
 
 for Dashboard
 Vanilla Js or some php graph framework like Lavacharts
