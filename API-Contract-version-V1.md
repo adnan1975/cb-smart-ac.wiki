@@ -1,4 +1,6 @@
 This Document is to show the API contract for V1 , the tool https://jsoneditoronline.org/ was used 
+# Note: this document is out dated please check out the Swagger documentation at http://104.248.180.30/v1/api-doc/index.html
+
 
 ## Device API Endpoint for adding measurement
 ### Path 
@@ -20,7 +22,8 @@ transactionId : unique identifier for the request.
     "temperature": 100,
     "humidity": 12,
     "ppm": 12,
-    "healthStatus": "enum150"
+    "healthStatus": "enum150",
+    "deviceId" : "1"
   },
   {
     "serialNumber": "string",
@@ -28,13 +31,14 @@ transactionId : unique identifier for the request.
     "temperature": 100,
     "humidity": 12,
     "ppm": 12,
-    "healthStatus": "enum150"
+    "healthStatus": "enum150",
+"deviceId" : "1"
   }
 ]</pre>
 
 ## Device API Endpoint for searching device
 ### Path 
-api/v1/device/find
+api/v1/devices
 ### Query Params
 <pre>
 serialNumber
